@@ -22,7 +22,10 @@ Introduction.
 
 ## Features
 
-Features section
+Features section:
+* Item 1
+* Item 2
+* Item 3
 
 
 ## Architecture
