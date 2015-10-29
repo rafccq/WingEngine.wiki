@@ -41,7 +41,7 @@ For the core functionalities, we used the _Bitsquid Foundation_ library, it prov
 * **Collision Detection**: Routines for collision detection between AABBs, OOBBs and spheres.
 
 
-* **Dependencies**: 
+## **Dependencies**: 
 * [Bitsquid Foundation](https://bitbucket.org/bitsquid/foundation): basic data structures.
 * [Devkitpro](http://devkitpro.org/): toolchains for homebrew development on Wii.
 * [libogc](http://wiibrew.org/wiki/Libogc): provides access to the console hardware.
@@ -49,7 +49,7 @@ For the core functionalities, we used the _Bitsquid Foundation_ library, it prov
 * [FreeTypeGX](http://wiibrew.org/wiki/FreeTypeGX): wrapper for freetype lib, for reading font files and rendering text
 * [Assimp](http://assimp.sourceforge.net/): library for loading 3D meshes.
 
-## Architecture
+## Class Diagram
 
 Currently these are the classes in the engine:
 ![](https://github.com/rafarc/WingEngine/blob/master/doc/classes.png)
