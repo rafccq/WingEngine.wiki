@@ -11,10 +11,10 @@ The engine is built using the Wii Homebrew development tools: devkitpro-ppc and 
 * **Core**: Foundation (bitsquid)
 For the core functionalities, we used the _Bitsquid Foundation_ library, it provides basic data structures like array, queue/stack, hash, string stream, and basic memory allocation.
 
-* **Mesh Loading**: _Assimp_ is used for model loading, so all formats supported by it can be loaded. The engine uses a custom mesh data format, mesh formats outputted from assimp can be converted using the command-line tool [MeshConv](https://github.com/rafarc/MeshConv).
+* **Mesh Loading**: _Assimp_ is used for model loading, so all formats supported by it can be loaded. The engine uses a custom mesh data format, mesh formats outputted from assimp can be converted using the command-line tool [MeshConv](https://github.com/rafarc/MeshConv). The mesh is a binary file, detailed in [this page](https://github.com/rafarc/WingEngine/wiki/File-Formats).
 
 
-* **Material and Texture**: Currently, a simple material system is implemented. Materials can reference a diffuse texture, and contain sub-materials. The material system will be expanded to support more complex materials.
+* **Material and Texture**: Currently, a simple material system is implemented. Materials can reference a diffuse texture, and contain sub-materials. The material system will be expanded to support more complex materials. The material is a binary file, detailed in the file formats [page](https://github.com/rafarc/WingEngine/wiki/File-Formats).
 
 
 * **Particle System**: a simple implementation of particle system using billboards, bucket sort for depth sorting, and interpolators for color, position, size and rotation. This component will also be expanded in future versions, to provide a powerful flexible particle system.
